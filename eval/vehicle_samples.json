@@ -1,0 +1,992 @@
+[
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   572,
+   309,
+   600,
+   356
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.213
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   981,
+   6,
+   1002,
+   33
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.141
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   0,
+   111,
+   38,
+   139
+  ],
+  "predicted": "car",
+  "confidence": 0.213
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   653,
+   268,
+   686,
+   311
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.218
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter2.jpg",
+  "bbox": [
+   3367,
+   1388,
+   4113,
+   1881
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.543
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   15,
+   416,
+   71,
+   464
+  ],
+  "predicted": "car",
+  "confidence": 0.394
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_13_15_08.jpg",
+  "bbox": [
+   448,
+   0,
+   501,
+   24
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.126
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\bus4.jpg",
+  "bbox": [
+   1967,
+   651,
+   2785,
+   958
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.863
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_14_59_13.jpg",
+  "bbox": [
+   26,
+   82,
+   68,
+   103
+  ],
+  "predicted": "car",
+  "confidence": 0.287
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2013-01-22_17_15_12.jpg",
+  "bbox": [
+   378,
+   165,
+   428,
+   208
+  ],
+  "predicted": "car",
+  "confidence": 0.715
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_10_23_25.jpg",
+  "bbox": [
+   1220,
+   366,
+   1270,
+   420
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.575
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_09_00_03.jpg",
+  "bbox": [
+   1133,
+   84,
+   1174,
+   131
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.308
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   934,
+   303,
+   974,
+   363
+  ],
+  "predicted": "car",
+  "confidence": 0.79
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_13_17_57.jpg",
+  "bbox": [
+   495,
+   23,
+   522,
+   48
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.216
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   413,
+   310,
+   454,
+   361
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.215
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_10_23_25.jpg",
+  "bbox": [
+   355,
+   309,
+   395,
+   358
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.231
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   360,
+   72,
+   391,
+   98
+  ],
+  "predicted": "car",
+  "confidence": 0.434
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_10_35_05.jpg",
+  "bbox": [
+   560,
+   70,
+   639,
+   123
+  ],
+  "predicted": "car",
+  "confidence": 0.762
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Sunny_2013-03-05_08_25_02.jpg",
+  "bbox": [
+   988,
+   187,
+   1087,
+   236
+  ],
+  "predicted": "car",
+  "confidence": 0.844
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-14_09_45_05.jpg",
+  "bbox": [
+   16,
+   194,
+   83,
+   225
+  ],
+  "predicted": "car",
+  "confidence": 0.124
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   776,
+   178,
+   802,
+   221
+  ],
+  "predicted": "car",
+  "confidence": 0.109
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_18_01.jpg",
+  "bbox": [
+   256,
+   10,
+   286,
+   31
+  ],
+  "predicted": "car",
+  "confidence": 0.279
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Sunny_2013-03-05_08_25_02.jpg",
+  "bbox": [
+   1012,
+   25,
+   1053,
+   64
+  ],
+  "predicted": "car",
+  "confidence": 0.449
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-14_11_15_07.jpg",
+  "bbox": [
+   994,
+   358,
+   1064,
+   443
+  ],
+  "predicted": "car",
+  "confidence": 0.785
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter1.jpg",
+  "bbox": [
+   2763,
+   1910,
+   3682,
+   2870
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.688
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-17_10_50_06.jpg",
+  "bbox": [
+   80,
+   251,
+   167,
+   312
+  ],
+  "predicted": "car",
+  "confidence": 0.877
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   193,
+   269,
+   240,
+   313
+  ],
+  "predicted": "car",
+  "confidence": 0.306
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   286,
+   93,
+   332,
+   128
+  ],
+  "predicted": "car",
+  "confidence": 0.311
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   107,
+   47,
+   153,
+   76
+  ],
+  "predicted": "car",
+  "confidence": 0.498
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-14_15_15_12.jpg",
+  "bbox": [
+   535,
+   527,
+   592,
+   565
+  ],
+  "predicted": "car",
+  "confidence": 0.326
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_10_23_25.jpg",
+  "bbox": [
+   1019,
+   146,
+   1053,
+   182
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.147
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\motorcycle3.jpg",
+  "bbox": [
+   1908,
+   1511,
+   2241,
+   1731
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.101
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-14_15_15_12.jpg",
+  "bbox": [
+   309,
+   59,
+   361,
+   104
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.692
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter1.jpg",
+  "bbox": [
+   4691,
+   2110,
+   5039,
+   2578
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.335
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\bus1.jpg",
+  "bbox": [
+   1783,
+   1586,
+   3196,
+   3029
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.334
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_10_23_25.jpg",
+  "bbox": [
+   836,
+   55,
+   859,
+   85
+  ],
+  "predicted": "car",
+  "confidence": 0.125
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_17_16_28.jpg",
+  "bbox": [
+   118,
+   8,
+   150,
+   23
+  ],
+  "predicted": "car",
+  "confidence": 0.227
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter1.jpg",
+  "bbox": [
+   4386,
+   2123,
+   4848,
+   2647
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.15
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\motorcycle3.jpg",
+  "bbox": [
+   0,
+   1893,
+   741,
+   2038
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.192
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-14_11_15_07.jpg",
+  "bbox": [
+   954,
+   123,
+   1037,
+   162
+  ],
+  "predicted": "car",
+  "confidence": 0.828
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_16_15_11.jpg",
+  "bbox": [
+   942,
+   432,
+   995,
+   468
+  ],
+  "predicted": "car",
+  "confidence": 0.307
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\motorcycle.jpg",
+  "bbox": [
+   3806,
+   2694,
+   4000,
+   2950
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.145
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   1220,
+   358,
+   1270,
+   410
+  ],
+  "predicted": "car",
+  "confidence": 0.796
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   414,
+   306,
+   455,
+   360
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.126
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_12_29_06.jpg",
+  "bbox": [
+   807,
+   81,
+   836,
+   119
+  ],
+  "predicted": "car",
+  "confidence": 0.729
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\truck3.jpg",
+  "bbox": [
+   2449,
+   1115,
+   2593,
+   1168
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.281
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter3.jpg",
+  "bbox": [
+   2453,
+   90,
+   2677,
+   181
+  ],
+  "predicted": "car",
+  "confidence": 0.208
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter.jpg",
+  "bbox": [
+   1760,
+   2339,
+   2594,
+   3881
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.811
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   860,
+   1,
+   885,
+   35
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.105
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter2.jpg",
+  "bbox": [
+   4305,
+   1486,
+   4632,
+   1975
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.107
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\motorcycle.jpg",
+  "bbox": [
+   3273,
+   2456,
+   3656,
+   2802
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.465
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   39,
+   192,
+   77,
+   230
+  ],
+  "predicted": "car",
+  "confidence": 0.296
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter2.jpg",
+  "bbox": [
+   533,
+   1199,
+   694,
+   1513
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.278
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_13_17_57.jpg",
+  "bbox": [
+   192,
+   268,
+   236,
+   314
+  ],
+  "predicted": "car",
+  "confidence": 0.554
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Sunny_2013-03-05_08_25_02.jpg",
+  "bbox": [
+   98,
+   95,
+   142,
+   143
+  ],
+  "predicted": "car",
+  "confidence": 0.513
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter2.jpg",
+  "bbox": [
+   3657,
+   1303,
+   3926,
+   1552
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.128
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_09_00_03.jpg",
+  "bbox": [
+   825,
+   78,
+   848,
+   104
+  ],
+  "predicted": "car",
+  "confidence": 0.221
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_10_23_25.jpg",
+  "bbox": [
+   919,
+   180,
+   951,
+   223
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.127
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_13_17_57.jpg",
+  "bbox": [
+   324,
+   161,
+   361,
+   192
+  ],
+  "predicted": "car",
+  "confidence": 0.436
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   211,
+   10,
+   240,
+   26
+  ],
+  "predicted": "car",
+  "confidence": 0.153
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_16_30_32.jpg",
+  "bbox": [
+   1108,
+   508,
+   1197,
+   550
+  ],
+  "predicted": "car",
+  "confidence": 0.699
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_17_16_28.jpg",
+  "bbox": [
+   693,
+   307,
+   720,
+   355
+  ],
+  "predicted": "car",
+  "confidence": 0.103
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_17_16_28.jpg",
+  "bbox": [
+   33,
+   165,
+   80,
+   198
+  ],
+  "predicted": "car",
+  "confidence": 0.14
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_17_16_28.jpg",
+  "bbox": [
+   193,
+   29,
+   221,
+   59
+  ],
+  "predicted": "car",
+  "confidence": 0.56
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\motorcycle.jpg",
+  "bbox": [
+   1416,
+   2657,
+   2042,
+   3371
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.362
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_10_23_25.jpg",
+  "bbox": [
+   996,
+   51,
+   1022,
+   85
+  ],
+  "predicted": "car",
+  "confidence": 0.476
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-17_09_50_05.jpg",
+  "bbox": [
+   261,
+   240,
+   316,
+   305
+  ],
+  "predicted": "car",
+  "confidence": 0.725
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-17_09_50_05.jpg",
+  "bbox": [
+   242,
+   41,
+   273,
+   54
+  ],
+  "predicted": "car",
+  "confidence": 0.112
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-17_10_50_06.jpg",
+  "bbox": [
+   319,
+   70,
+   357,
+   105
+  ],
+  "predicted": "car",
+  "confidence": 0.365
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_14_29_11.jpg",
+  "bbox": [
+   148,
+   269,
+   217,
+   314
+  ],
+  "predicted": "car",
+  "confidence": 0.34
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter1.jpg",
+  "bbox": [
+   3385,
+   1785,
+   4234,
+   2831
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.717
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Sunny_2013-03-05_10_25_05.jpg",
+  "bbox": [
+   1073,
+   55,
+   1113,
+   97
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.714
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter2.jpg",
+  "bbox": [
+   4696,
+   1343,
+   4863,
+   1610
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.357
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   122,
+   166,
+   157,
+   198
+  ],
+  "predicted": "car",
+  "confidence": 0.174
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_13_17_57.jpg",
+  "bbox": [
+   779,
+   0,
+   802,
+   15
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.146
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   171,
+   101,
+   208,
+   144
+  ],
+  "predicted": "car",
+  "confidence": 0.105
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_13_15_08.jpg",
+  "bbox": [
+   1021,
+   267,
+   1077,
+   340
+  ],
+  "predicted": "car",
+  "confidence": 0.874
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\scooter2.jpg",
+  "bbox": [
+   1609,
+   1316,
+   2482,
+   1765
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.162
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   880,
+   181,
+   909,
+   224
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.173
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   465,
+   276,
+   500,
+   312
+  ],
+  "predicted": "car",
+  "confidence": 0.165
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   490,
+   307,
+   527,
+   365
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.128
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_10_35_05.jpg",
+  "bbox": [
+   1005,
+   20,
+   1045,
+   64
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.581
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   475,
+   0,
+   506,
+   25
+  ],
+  "predicted": "car",
+  "confidence": 0.106
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Cloudy_2012-12-17_10_50_06.jpg",
+  "bbox": [
+   653,
+   150,
+   705,
+   194
+  ],
+  "predicted": "car",
+  "confidence": 0.839
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_14_59_13.jpg",
+  "bbox": [
+   503,
+   99,
+   537,
+   126
+  ],
+  "predicted": "car",
+  "confidence": 0.525
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Sunny_2013-03-05_08_25_02.jpg",
+  "bbox": [
+   230,
+   254,
+   290,
+   326
+  ],
+  "predicted": "car",
+  "confidence": 0.523
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_07_48_02.jpg",
+  "bbox": [
+   776,
+   177,
+   802,
+   221
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.328
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_23_19.jpg",
+  "bbox": [
+   223,
+   78,
+   255,
+   103
+  ],
+  "predicted": "car",
+  "confidence": 0.183
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_12_29_06.jpg",
+  "bbox": [
+   1053,
+   53,
+   1080,
+   83
+  ],
+  "predicted": "car",
+  "confidence": 0.249
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\extra\\motorcycle3.jpg",
+  "bbox": [
+   1629,
+   1362,
+   1841,
+   1554
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.104
+ }
+]

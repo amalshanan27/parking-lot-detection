@@ -1,0 +1,42 @@
+{
+  "total_labeled": 33,
+  "not_vehicle": 4,
+  "classification_accuracy": 0.8621,
+  "per_class": {
+    "car": {
+      "precision": 1.0,
+      "recall": 0.8519,
+      "f1": 0.92,
+      "n": 27
+    },
+    "two_wheeler": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "n": 0
+    },
+    "truck_bus": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "n": 2
+    }
+  },
+  "confusion_matrix": [
+    [
+      23,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ]
+}

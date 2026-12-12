@@ -1,0 +1,365 @@
+[
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_13_46_18.jpg",
+  "bbox": [
+   0,
+   34,
+   29,
+   61
+  ],
+  "predicted": "car",
+  "confidence": 0.44
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_09_58_59.jpg",
+  "bbox": [
+   177,
+   155,
+   221,
+   192
+  ],
+  "predicted": "car",
+  "confidence": 0.149
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_09_16_06.jpg",
+  "bbox": [
+   305,
+   485,
+   362,
+   560
+  ],
+  "predicted": "car",
+  "confidence": 0.702
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_09_16_06.jpg",
+  "bbox": [
+   1022,
+   306,
+   1060,
+   357
+  ],
+  "predicted": "car",
+  "confidence": 0.703
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Rainy_2012-12-26_18_00_14.jpg",
+  "bbox": [
+   701,
+   6,
+   909,
+   78
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.937
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_53_20.jpg",
+  "bbox": [
+   588,
+   13,
+   614,
+   44
+  ],
+  "predicted": "car",
+  "confidence": 0.309
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_14_16_20.jpg",
+  "bbox": [
+   922,
+   179,
+   952,
+   220
+  ],
+  "predicted": "car",
+  "confidence": 0.754
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_14_46_21.jpg",
+  "bbox": [
+   123,
+   269,
+   174,
+   310
+  ],
+  "predicted": "car",
+  "confidence": 0.62
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_07_46_02.jpg",
+  "bbox": [
+   497,
+   17,
+   521,
+   46
+  ],
+  "predicted": "car",
+  "confidence": 0.108
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_53_20.jpg",
+  "bbox": [
+   1218,
+   365,
+   1271,
+   421
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.503
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_14_16_20.jpg",
+  "bbox": [
+   363,
+   496,
+   410,
+   553
+  ],
+  "predicted": "car",
+  "confidence": 0.757
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_53_20.jpg",
+  "bbox": [
+   490,
+   307,
+   527,
+   366
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.512
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-10-31_09_48_08.jpg",
+  "bbox": [
+   846,
+   363,
+   920,
+   411
+  ],
+  "predicted": "car",
+  "confidence": 0.858
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_17_30_35.jpg",
+  "bbox": [
+   128,
+   412,
+   182,
+   473
+  ],
+  "predicted": "car",
+  "confidence": 0.356
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_13_46_18.jpg",
+  "bbox": [
+   443,
+   160,
+   488,
+   234
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.536
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_09_16_06.jpg",
+  "bbox": [
+   117,
+   633,
+   169,
+   699
+  ],
+  "predicted": "car",
+  "confidence": 0.108
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_14_15_09.jpg",
+  "bbox": [
+   280,
+   171,
+   298,
+   189
+  ],
+  "predicted": "two_wheeler",
+  "confidence": 0.153
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_17_59_20.jpg",
+  "bbox": [
+   512,
+   157,
+   543,
+   190
+  ],
+  "predicted": "car",
+  "confidence": 0.453
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_53_20.jpg",
+  "bbox": [
+   1177,
+   265,
+   1223,
+   315
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.606
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_17_59_20.jpg",
+  "bbox": [
+   819,
+   422,
+   855,
+   484
+  ],
+  "predicted": "car",
+  "confidence": 0.192
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_14_46_21.jpg",
+  "bbox": [
+   96,
+   410,
+   149,
+   474
+  ],
+  "predicted": "car",
+  "confidence": 0.743
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Rainy_2012-12-26_17_30_14.jpg",
+  "bbox": [
+   601,
+   28,
+   617,
+   36
+  ],
+  "predicted": "car",
+  "confidence": 0.102
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_53_20.jpg",
+  "bbox": [
+   348,
+   189,
+   378,
+   229
+  ],
+  "predicted": "car",
+  "confidence": 0.116
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_14_15_09.jpg",
+  "bbox": [
+   718,
+   195,
+   797,
+   269
+  ],
+  "predicted": "car",
+  "confidence": 0.853
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_14_18_00.jpg",
+  "bbox": [
+   613,
+   8,
+   638,
+   44
+  ],
+  "predicted": "car",
+  "confidence": 0.119
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_14_18_00.jpg",
+  "bbox": [
+   274,
+   313,
+   319,
+   358
+  ],
+  "predicted": "car",
+  "confidence": 0.824
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR04_Rainy_2012-12-26_17_30_14.jpg",
+  "bbox": [
+   699,
+   6,
+   906,
+   78
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.935
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-11-10_14_18_00.jpg",
+  "bbox": [
+   1088,
+   272,
+   1150,
+   368
+  ],
+  "predicted": "car",
+  "confidence": 0.164
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-17_09_58_59.jpg",
+  "bbox": [
+   434,
+   71,
+   474,
+   128
+  ],
+  "predicted": "car",
+  "confidence": 0.206
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Rainy_2012-10-25_08_53_20.jpg",
+  "bbox": [
+   413,
+   310,
+   453,
+   361
+  ],
+  "predicted": "truck_bus",
+  "confidence": 0.579
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Sunny_2012-09-13_17_30_35.jpg",
+  "bbox": [
+   0,
+   113,
+   39,
+   139
+  ],
+  "predicted": "car",
+  "confidence": 0.804
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\PUCPR_Cloudy_2012-09-28_14_46_21.jpg",
+  "bbox": [
+   542,
+   0,
+   574,
+   23
+  ],
+  "predicted": "car",
+  "confidence": 0.42
+ },
+ {
+  "image": "C:\\Users\\hp\\parking-lot-detection\\data\\yolo_v2\\images\\test\\UFPR05_Cloudy_2013-03-19_14_15_09.jpg",
+  "bbox": [
+   510,
+   218,
+   608,
+   270
+  ],
+  "predicted": "car",
+  "confidence": 0.859
+ }
+]

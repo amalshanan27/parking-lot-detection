@@ -1,3 +1,5 @@
+import statistics
+
 from ultralytics import YOLO
 import torch
 
@@ -9,6 +11,21 @@ COCO_TO_TYPE = {
     5: "truck_bus",     # bus
     7: "truck_bus",     # truck
 }
+
+
+def adjust_types(vehicles, min_conf=0.5, min_ratio=1.5):
+    """Accept truck_bus only if the box is clearly larger than the typical
+    vehicle in the same image and the confidence is reasonable."""
+    if not vehicles:
+        return vehicles
+    areas = [(v["bbox"][2] - v["bbox"][0]) * (v["bbox"][3] - v["bbox"][1]) for v in vehicles]
+    median_area = statistics.median(areas)
+    for v, a in zip(vehicles, areas):
+        if v["vehicle_type"] == "truck_bus" and (
+                v["confidence"] < min_conf or a < min_ratio * median_area):
+            v["vehicle_type"] = "car"
+            v["type_adjusted"] = True
+    return vehicles
 
 
 class VehicleDetector:
@@ -39,4 +56,4 @@ class VehicleDetector:
                 "vehicle_type": COCO_TO_TYPE[cls_id],
                 "confidence": round(float(box.conf[0]), 3),
             })
-        return vehicles
+        return adjust_types(vehicles)

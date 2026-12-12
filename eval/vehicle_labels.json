@@ -1,0 +1,362 @@
+{
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[572, 309, 600, 356]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[981, 6, 1002, 33]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[0, 111, 38, 139]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[653, 268, 686, 311]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "scooter2.jpg|[3367, 1388, 4113, 1881]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[15, 416, 71, 464]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Cloudy_2013-03-19_13_15_08.jpg|[448, 0, 501, 24]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "bus4.jpg|[1967, 651, 2785, 958]": {
+  "label": "truck_bus",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Sunny_2012-09-17_14_59_13.jpg|[26, 82, 68, 103]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2013-01-22_17_15_12.jpg|[378, 165, 428, 208]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Rainy_2012-10-25_10_23_25.jpg|[1220, 366, 1270, 420]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "UFPR05_Cloudy_2013-03-19_09_00_03.jpg|[1133, 84, 1174, 131]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[934, 303, 974, 363]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-11-10_13_17_57.jpg|[495, 23, 522, 48]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[413, 310, 454, 361]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Rainy_2012-10-25_10_23_25.jpg|[355, 309, 395, 358]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[360, 72, 391, 98]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Cloudy_2013-03-19_10_35_05.jpg|[560, 70, 639, 123]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Sunny_2013-03-05_08_25_02.jpg|[988, 187, 1087, 236]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-14_09_45_05.jpg|[16, 194, 83, 225]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[776, 178, 802, 221]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_18_01.jpg|[256, 10, 286, 31]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Sunny_2013-03-05_08_25_02.jpg|[1012, 25, 1053, 64]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-14_11_15_07.jpg|[994, 358, 1064, 443]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "scooter1.jpg|[2763, 1910, 3682, 2870]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "UFPR04_Cloudy_2012-12-17_10_50_06.jpg|[80, 251, 167, 312]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[193, 269, 240, 313]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[286, 93, 332, 128]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[107, 47, 153, 76]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-14_15_15_12.jpg|[535, 527, 592, 565]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Rainy_2012-10-25_10_23_25.jpg|[1019, 146, 1053, 182]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "motorcycle3.jpg|[1908, 1511, 2241, 1731]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "UFPR04_Cloudy_2012-12-14_15_15_12.jpg|[309, 59, 361, 104]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "scooter1.jpg|[4691, 2110, 5039, 2578]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "bus1.jpg|[1783, 1586, 3196, 3029]": {
+  "label": "truck_bus",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Rainy_2012-10-25_10_23_25.jpg|[836, 55, 859, 85]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-09-28_17_16_28.jpg|[118, 8, 150, 23]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "scooter1.jpg|[4386, 2123, 4848, 2647]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "motorcycle3.jpg|[0, 1893, 741, 2038]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "UFPR04_Cloudy_2012-12-14_11_15_07.jpg|[954, 123, 1037, 162]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Cloudy_2013-03-19_16_15_11.jpg|[942, 432, 995, 468]": {
+  "label": "not_vehicle",
+  "predicted": "car"
+ },
+ "motorcycle.jpg|[3806, 2694, 4000, 2950]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[1220, 358, 1270, 410]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[414, 306, 455, 360]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Sunny_2012-09-17_12_29_06.jpg|[807, 81, 836, 119]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "truck3.jpg|[2449, 1115, 2593, 1168]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "scooter3.jpg|[2453, 90, 2677, 181]": {
+  "label": "not_vehicle",
+  "predicted": "car"
+ },
+ "scooter.jpg|[1760, 2339, 2594, 3881]": {
+  "label": "not_vehicle",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[860, 1, 885, 35]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "scooter2.jpg|[4305, 1486, 4632, 1975]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "motorcycle.jpg|[3273, 2456, 3656, 2802]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[39, 192, 77, 230]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "scooter2.jpg|[533, 1199, 694, 1513]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Sunny_2012-11-10_13_17_57.jpg|[192, 268, 236, 314]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Sunny_2013-03-05_08_25_02.jpg|[98, 95, 142, 143]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "scooter2.jpg|[3657, 1303, 3926, 1552]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "UFPR05_Cloudy_2013-03-19_09_00_03.jpg|[825, 78, 848, 104]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Rainy_2012-10-25_10_23_25.jpg|[919, 180, 951, 223]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Sunny_2012-11-10_13_17_57.jpg|[324, 161, 361, 192]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[211, 10, 240, 26]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-09-13_16_30_32.jpg|[1108, 508, 1197, 550]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-09-28_17_16_28.jpg|[693, 307, 720, 355]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-09-28_17_16_28.jpg|[33, 165, 80, 198]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-09-28_17_16_28.jpg|[193, 29, 221, 59]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "motorcycle.jpg|[1416, 2657, 2042, 3371]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Rainy_2012-10-25_10_23_25.jpg|[996, 51, 1022, 85]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-17_09_50_05.jpg|[261, 240, 316, 305]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-17_09_50_05.jpg|[242, 41, 273, 54]": {
+  "label": "not_vehicle",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-17_10_50_06.jpg|[319, 70, 357, 105]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-09-17_14_29_11.jpg|[148, 269, 217, 314]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "scooter1.jpg|[3385, 1785, 4234, 2831]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "UFPR05_Sunny_2013-03-05_10_25_05.jpg|[1073, 55, 1113, 97]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "scooter2.jpg|[4696, 1343, 4863, 1610]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[122, 166, 157, 198]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-11-10_13_17_57.jpg|[779, 0, 802, 15]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[171, 101, 208, 144]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Cloudy_2013-03-19_13_15_08.jpg|[1021, 267, 1077, 340]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "scooter2.jpg|[1609, 1316, 2482, 1765]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[880, 181, 909, 224]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[465, 276, 500, 312]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[490, 307, 527, 365]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "UFPR05_Cloudy_2013-03-19_10_35_05.jpg|[1005, 20, 1045, 64]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[475, 0, 506, 25]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR04_Cloudy_2012-12-17_10_50_06.jpg|[653, 150, 705, 194]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-09-17_14_59_13.jpg|[503, 99, 537, 126]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "UFPR05_Sunny_2013-03-05_08_25_02.jpg|[230, 254, 290, 326]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Cloudy_2012-10-31_07_48_02.jpg|[776, 177, 802, 221]": {
+  "label": "car",
+  "predicted": "truck_bus"
+ },
+ "PUCPR_Rainy_2012-10-25_08_23_19.jpg|[223, 78, 255, 103]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "PUCPR_Sunny_2012-09-17_12_29_06.jpg|[1053, 53, 1080, 83]": {
+  "label": "car",
+  "predicted": "car"
+ },
+ "motorcycle3.jpg|[1629, 1362, 1841, 1554]": {
+  "label": "two_wheeler",
+  "predicted": "two_wheeler"
+ }
+}
