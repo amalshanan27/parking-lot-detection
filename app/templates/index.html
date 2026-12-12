@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parking Lot Detection</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1c1f24; --muted:#5f6772; --line:#dde1e6; --accent:#1f6feb; --free:#1a9c3e; --occ:#d1242f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111418; --card:#1a1e24; --text:#e6e9ed; --muted:#9aa3ad; --line:#2c333b; --accent:#4c8dff; --free:#3fb950; --occ:#f85149; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  form { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; }
+  label { display:flex; flex-direction:column; gap:4px; font-size:.85rem; color:var(--muted); }
+  input[type=text], input[type=file] { padding:8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--text); }
+  button { padding:9px 16px; border:0; border-radius:6px; background:var(--accent); color:#fff; font-size:.95rem; cursor:pointer; }
+  button.secondary { background:transparent; color:var(--text); border:1px solid var(--line); }
+  button:disabled { opacity:.5; cursor:wait; }
+  .note { font-size:.82rem; color:var(--muted); margin:10px 0 0; }
+  #status { margin:0 0 12px; }
+  .error { color: var(--occ); }
+  #summary { display:flex; flex-wrap:wrap; gap:20px; margin-bottom:12px; font-size:1rem; }
+  #summary b { font-size:1.4rem; }
+  img#result { max-width:100%; height:auto; border-radius:8px; border:1px solid var(--line); }
+  .tablewrap { overflow-x:auto; max-height:360px; overflow-y:auto; }
+  table { border-collapse: collapse; width:100%; font-size:.88rem; }
+  th, td { text-align:left; padding:6px 10px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  .free { color:var(--free); font-weight:600; }
+  .occupied { color:var(--occ); font-weight:600; }
+  pre { overflow-x:auto; max-height:300px; overflow-y:auto; font-size:.8rem; background:var(--bg); padding:10px; border-radius:6px; }
+  details summary { cursor:pointer; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Parking Lot Detection</h1>
+  <p class="sub">Upload a parking lot photo. The system finds the slots, checks which are occupied, and names the vehicle type.</p>
+
+  <div class="card">
+    <form id="form">
+      <label>Photo <input type="file" id="image" accept="image/*" required></label>
+      <label>Camera ID <input type="text" id="camera" value="cam_01" pattern="[A-Za-z0-9_-]{1,40}" required></label>
+      <button type="submit" id="go">Detect</button>
+      <button type="button" class="secondary" id="reset">Reset this camera</button>
+    </form>
+    <p class="note">The first photo sent for a camera ID defines that camera's slots. Use one camera ID per parking lot, and use Reset if the first photo was a bad one.</p>
+  </div>
+
+  <p id="status"></p>
+
+  <div id="output" hidden>
+    <div class="card">
+      <div id="summary"></div>
+      <img id="result" alt="Annotated parking lot">
+    </div>
+    <div class="card">
+      <div class="tablewrap"><table>
+        <thead><tr><th>Slot</th><th>Status</th><th>Vehicle</th><th>Confidence</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+    </div>
+    <div class="card"><details><summary>Raw JSON response</summary><pre id="json"></pre></details></div>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+$("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const file = $("image").files[0];
+  if (!file) return;
+  const body = new FormData();
+  body.append("image", file);
+  body.append("camera_id", $("camera").value.trim());
+
+  $("go").disabled = true;
+  $("status").className = "";
+  $("status").textContent = "Detecting... the first photo for a new camera takes longer.";
+  try {
+    const res = await fetch("/detect", { method: "POST", body });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "Request failed");
+    show(data);
+    $("status").textContent = "Done in " + data.processing_seconds + " s.";
+  } catch (err) {
+    $("status").className = "error";
+    $("status").textContent = "Error: " + err.message;
+  } finally {
+    $("go").disabled = false;
+  }
+});
+
+function show(data) {
+  const slots = data.slots;
+  const occ = slots.filter((s) => s.status === "occupied").length;
+  $("summary").innerHTML = "";
+  [["Slots", slots.length], ["Occupied", occ], ["Free", slots.length - occ]].forEach(([k, v]) => {
+    const d = document.createElement("div");
+    d.append(k + " ");
+    const b = document.createElement("b");
+    b.textContent = v;
+    d.append(b);
+    $("summary").append(d);
+  });
+
+  $("result").src = data.annotated_image + "?t=" + Date.now();
+
+  const rows = $("rows");
+  rows.innerHTML = "";
+  slots.forEach((s) => {
+    const tr = document.createElement("tr");
+    [s.slot_id, s.status, s.vehicle_type || "-", s.confidence].forEach((val, i) => {
+      const td = document.createElement("td");
+      td.textContent = val;
+      if (i === 1) td.className = s.status;
+      tr.append(td);
+    });
+    rows.append(tr);
+  });
+
+  const copy = { ...data, slots: slots.slice(0, 3) };
+  $("json").textContent = JSON.stringify(copy, null, 2) +
+    (slots.length > 3 ? "\n\n(first 3 of " + slots.length + " slots shown)" : "");
+  $("output").hidden = false;
+}
+
+$("reset").addEventListener("click", async () => {
+  const cam = $("camera").value.trim();
+  if (!cam) return;
+  if (!confirm("Delete the stored slots and history for '" + cam + "'?")) return;
+  const res = await fetch("/cameras/" + encodeURIComponent(cam), { method: "DELETE" });
+  $("status").className = res.ok ? "" : "error";
+  $("status").textContent = res.ok ? "Camera '" + cam + "' reset." : "Reset failed.";
+  $("output").hidden = true;
+});
+</script>
+</body>
+</html>

@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 import cv2
 import numpy as np
-from flask import Flask, Response, jsonify, request, send_from_directory
+from flask import Flask, Response, jsonify, render_template, request, send_from_directory
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))   # so "core" and "db" can be imported
@@ -34,6 +34,10 @@ def to_xml(result):
         for x, y in s["polygon"]:
             ET.SubElement(poly, "point", x=str(x), y=str(y))
     return ET.tostring(root, encoding="utf-8", xml_declaration=True)
+
+@app.get("/")
+def index():
+    return render_template("index.html")
 
 
 @app.get("/health")
