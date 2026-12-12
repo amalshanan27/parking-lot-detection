@@ -124,3 +124,10 @@ def get_latest_status(camera_id, db_path=DB_PATH):
         "confidence": r["confidence"],
         "timestamp": r["timestamp"],
     } for r in rows]
+
+def reset_camera(camera_id, db_path=DB_PATH):
+    with connect(db_path) as conn:
+        conn.execute(
+            "DELETE FROM slot_status WHERE slot_id IN "
+            "(SELECT slot_id FROM slots WHERE camera_id = ?)", (camera_id,))
+        conn.execute("DELETE FROM slots WHERE camera_id = ?", (camera_id,))
