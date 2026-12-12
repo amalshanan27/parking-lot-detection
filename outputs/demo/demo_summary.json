@@ -1,0 +1,90 @@
+[
+  {
+    "image": "UFPR04_Sunny_1.jpg",
+    "camera_id": "demo_ufpr04",
+    "slots_found": 28,
+    "occupied_predicted": 2,
+    "occupied_ground_truth": 2,
+    "labeled_slots_ground_truth": 28
+  },
+  {
+    "image": "UFPR04_Cloudy_2.jpg",
+    "camera_id": "demo_ufpr04",
+    "slots_found": 28,
+    "occupied_predicted": 28,
+    "occupied_ground_truth": 28,
+    "labeled_slots_ground_truth": 28
+  },
+  {
+    "image": "UFPR04_Rainy_3.jpg",
+    "camera_id": "demo_ufpr04",
+    "slots_found": 28,
+    "occupied_predicted": 1,
+    "occupied_ground_truth": 1,
+    "labeled_slots_ground_truth": 28
+  },
+  {
+    "image": "UFPR04_Sunny_4.jpg",
+    "camera_id": "demo_ufpr04",
+    "slots_found": 28,
+    "occupied_predicted": 3,
+    "occupied_ground_truth": 3,
+    "labeled_slots_ground_truth": 28
+  },
+  {
+    "image": "UFPR05_Sunny_1.jpg",
+    "camera_id": "demo_ufpr05",
+    "slots_found": 41,
+    "occupied_predicted": 41,
+    "occupied_ground_truth": 40,
+    "labeled_slots_ground_truth": 40
+  },
+  {
+    "image": "UFPR05_Cloudy_2.jpg",
+    "camera_id": "demo_ufpr05",
+    "slots_found": 41,
+    "occupied_predicted": 41,
+    "occupied_ground_truth": 40,
+    "labeled_slots_ground_truth": 40
+  },
+  {
+    "image": "UFPR05_Sunny_4.jpg",
+    "camera_id": "demo_ufpr05",
+    "slots_found": 41,
+    "occupied_predicted": 0,
+    "occupied_ground_truth": 0,
+    "labeled_slots_ground_truth": 40
+  },
+  {
+    "image": "PUCPR_Sunny_1.jpg",
+    "camera_id": "demo_pucpr",
+    "slots_found": 100,
+    "occupied_predicted": 54,
+    "occupied_ground_truth": 92,
+    "labeled_slots_ground_truth": 100
+  },
+  {
+    "image": "PUCPR_Cloudy_2.jpg",
+    "camera_id": "demo_pucpr",
+    "slots_found": 100,
+    "occupied_predicted": 1,
+    "occupied_ground_truth": 0,
+    "labeled_slots_ground_truth": 100
+  },
+  {
+    "image": "PUCPR_Rainy_3.jpg",
+    "camera_id": "demo_pucpr",
+    "slots_found": 100,
+    "occupied_predicted": 39,
+    "occupied_ground_truth": 64,
+    "labeled_slots_ground_truth": 100
+  },
+  {
+    "image": "PUCPR_Sunny_4.jpg",
+    "camera_id": "demo_pucpr",
+    "slots_found": 100,
+    "occupied_predicted": 49,
+    "occupied_ground_truth": 73,
+    "labeled_slots_ground_truth": 100
+  }
+]
