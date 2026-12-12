@@ -4,3 +4,4 @@ data/
 __pycache__/
 *.db
 outputs/*.mp4
+runs/
