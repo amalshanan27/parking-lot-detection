@@ -1,0 +1,65 @@
+{
+  "0.1": {
+    "accuracy": 0.8769,
+    "precision_occupied": 0.9652,
+    "recall_occupied": 0.6962,
+    "f1_occupied": 0.8089,
+    "confusion_matrix [[TN, FP], [FN, TP]]": [
+      [
+        13246,
+        202
+      ],
+      [
+        2444,
+        5600
+      ]
+    ],
+    "accuracy_per_lot": {
+      "UFPR04": 0.9648,
+      "UFPR05": 0.9927,
+      "PUCPR": 0.8259
+    }
+  },
+  "0.2": {
+    "accuracy": 0.8814,
+    "precision_occupied": 0.9872,
+    "recall_occupied": 0.6919,
+    "f1_occupied": 0.8136,
+    "confusion_matrix [[TN, FP], [FN, TP]]": [
+      [
+        13376,
+        72
+      ],
+      [
+        2478,
+        5566
+      ]
+    ],
+    "accuracy_per_lot": {
+      "UFPR04": 0.9596,
+      "UFPR05": 0.9952,
+      "PUCPR": 0.8323
+    }
+  },
+  "0.3": {
+    "accuracy": 0.8814,
+    "precision_occupied": 0.9911,
+    "recall_occupied": 0.6895,
+    "f1_occupied": 0.8132,
+    "confusion_matrix [[TN, FP], [FN, TP]]": [
+      [
+        13398,
+        50
+      ],
+      [
+        2498,
+        5546
+      ]
+    ],
+    "accuracy_per_lot": {
+      "UFPR04": 0.9524,
+      "UFPR05": 0.9954,
+      "PUCPR": 0.8334
+    }
+  }
+}

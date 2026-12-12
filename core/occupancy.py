@@ -8,7 +8,7 @@ def _make_polygon(points):
     return poly
 
 
-def assign_occupancy(slots, vehicles, min_overlap=0.3):
+def assign_occupancy(slots, vehicles, min_overlap=0.2):
     """
     slots:    list of {"slot_id": str, "polygon": [[x, y] * 4]}
     vehicles: list of dicts from VehicleDetector.detect()

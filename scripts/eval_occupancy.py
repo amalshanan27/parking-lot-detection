@@ -14,9 +14,14 @@ from core.slot_detector import SlotDetector
 from core.vehicle_detector import VehicleDetector
 from core.occupancy import assign_occupancy
 
+# usage: python scripts\eval_occupancy.py <vehicle_conf> <imgsz> <split>
+CONF = float(sys.argv[1]) if len(sys.argv) > 1 else 0.25
+IMGSZ = int(sys.argv[2]) if len(sys.argv) > 2 else 1280
+SPLIT = sys.argv[3] if len(sys.argv) > 3 else "test"
+
 DATA = ROOT / "data" / "yolo_v2"
 LOTS = ["UFPR04", "UFPR05", "PUCPR"]
-THRESHOLDS = [0.2, 0.3, 0.4, 0.5]
+THRESHOLDS = [0.1, 0.2, 0.3]
 IOU_MATCH = 0.5
 
 
@@ -40,14 +45,16 @@ def iou(a, b):
 
 
 def main():
-    slot_det, veh_det = SlotDetector(), VehicleDetector()
+    print(f"Settings: vehicle conf={CONF}, imgsz={IMGSZ}, split={SPLIT}")
+    slot_det = SlotDetector()
+    veh_det = VehicleDetector(conf=CONF, imgsz=IMGSZ)
     data = {}
 
     for lot in LOTS:
-        images = sorted((DATA / "images" / "test").glob(f"{lot}_*.jpg"))
+        images = sorted((DATA / "images" / SPLIT).glob(f"{lot}_*.jpg"))
         if not images:
             continue
-        xml_of = lambda p: DATA / "xml" / "test" / f"{p.stem}.xml"
+        xml_of = lambda p: DATA / "xml" / SPLIT / f"{p.stem}.xml"
 
         # camera setup: detect the slots once, from the first image
         polys = slot_det.detect(cv2.imread(str(images[0])))
@@ -66,7 +73,7 @@ def main():
                     best_i, best_iou = i, v
             if best_iou >= IOU_MATCH:
                 mapping[gid] = best_i
-        print(f"{lot}: {len(images)} test images, {len(slots)} slots detected, "
+        print(f"{lot}: {len(images)} images, {len(slots)} slots detected, "
               f"{len(mapping)} of {len(gt0)} ground-truth slots matched")
 
         items = []
@@ -106,8 +113,9 @@ def main():
 
     out = ROOT / "eval"
     out.mkdir(exist_ok=True)
-    (out / "occupancy_results.json").write_text(json.dumps(report, indent=2))
-    print("\nSaved eval/occupancy_results.json")
+    name = f"occupancy_{SPLIT}_conf{CONF}_img{IMGSZ}.json"
+    (out / name).write_text(json.dumps(report, indent=2))
+    print(f"\nSaved eval/{name}")
 
 
 if __name__ == "__main__":

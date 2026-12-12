@@ -12,7 +12,7 @@ COCO_TO_TYPE = {
 
 
 class VehicleDetector:
-    def __init__(self, weights="models/yolov8s.pt", conf=0.25, imgsz=1280):
+    def __init__(self, weights="models/yolov8s.pt", conf=0.1, imgsz=1920):
         self.device = 0 if torch.cuda.is_available() else "cpu"
         self.model = YOLO(weights)
         self.conf = conf
