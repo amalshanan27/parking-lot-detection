@@ -1,7 +1,8 @@
 venv/
 data/
-*.pt
-__pycache__/
-*.db
-outputs/*.mp4
 runs/
+*.db
+__pycache__/
+*.pt
+!models/slot_obb_v2_best.pt
+outputs/api/
