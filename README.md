@@ -4,9 +4,7 @@ A small service that looks at a photo of a parking lot and reports, for every sl
 whether it is free or occupied, and what kind of vehicle is in it. Results come back as JSON (or
 XML) and are saved in SQLite. There is also a simple web page for trying it.
 
-This was built for the second round of an interview, so the write-up is honest about what works
-and what does not. The full step-by-step history, including the mistakes, is in
-[PROJECT_LOG.md](PROJECT_LOG.md).
+The short technical note is in [docs/technical_note.md](docs/technical_note.md).
 
 ![Web page](docs/web_ui.png)
 
@@ -27,7 +25,8 @@ why slots need their own trained model, while vehicles do not.
 
 ## Run it
 
-Python 3.10 and a Windows or Linux machine. A GPU is strongly recommended (CPU works but is slow).
+Tested on Windows with Python 3.10 and an NVIDIA GPU. The code falls back to CPU if there is no
+GPU, but I have not tested that, and it will be slow.
 
 ```
 git clone https://github.com/amalshanan27/parking-lot-detection.git
@@ -40,11 +39,12 @@ Install PyTorch first, using the command for your system from https://pytorch.or
 
 ```
 pip install -r requirements.txt
-python app\main.py
+python app/main.py
 ```
 
 Open http://127.0.0.1:5000, choose a photo, give it a camera ID and press Detect. Use one camera ID
-per parking lot. The trained slot model is in `models/`. The COCO vehicle weights download
+per parking lot. For the PKLot test images, use `cam_ufpr04`, `cam_ufpr05` and `cam_pucpr` for the
+matching lot. The trained slot model is in `models/`. The COCO vehicle weights download
 automatically on first run. Run everything from the project root.
 
 ### API
@@ -152,7 +152,7 @@ db/         SQLite code
 scripts/    dataset preparation, training, evaluation, demo scripts
 eval/       saved evaluation results
 models/     trained slot model
-docs/       training curves and screenshots
+docs/       training curves, technical note, screenshot
 outputs/    demo images and time-lapse
 ```
 
